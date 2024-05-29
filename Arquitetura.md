@@ -14,3 +14,5 @@ Para o sistema de controle de presença da Escola Octógono, os principais compo
 
 ## Diagrama de Microserviços
 
+
+![image](https://github.com/beagunji/SistemaPresenca-EscolaOctogono/assets/110856820/09f1aa64-267e-4171-bf49-a2a8ed906e43)
