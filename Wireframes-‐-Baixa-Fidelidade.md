@@ -1,1 +1,5 @@
-FOTOS
+![Captura de tela 2024-05-28 235136](https://github.com/beagunji/SistemaPresenca-EscolaOctogono/assets/111396466/bbbbdd26-407a-4e10-8ccb-b9b00580b0ed)
+![Captura de tela 2024-05-28 235147](https://github.com/beagunji/SistemaPresenca-EscolaOctogono/assets/111396466/3e508fe8-6f52-448e-af45-c9b9666b07ec)
+![Captura de tela 2024-05-28 235204](https://github.com/beagunji/SistemaPresenca-EscolaOctogono/assets/111396466/fefc8457-51d6-4a1a-b176-f8e14ad42415)
+![Captura de tela 2024-05-28 235214](https://github.com/beagunji/SistemaPresenca-EscolaOctogono/assets/111396466/e0d721a2-83a4-41d5-a52c-b322e6ebfaa8)
+![Captura de tela 2024-05-28 235222](https://github.com/beagunji/SistemaPresenca-EscolaOctogono/assets/111396466/e032b0c2-88d1-4ca8-8a72-1bc78c7a3003)
